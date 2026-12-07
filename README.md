@@ -8,7 +8,7 @@ Desenvolvedor de software com experiência em aplicações corporativas, APIs RE
 
 - Experiência em saúde, sistemas administrativos/ERP e aplicações operacionais.
 - Vivência com AWS, CI/CD, Docker, Kubernetes e monitoramento.
-- Bacharelado em Ciência da Computação pela FEMA, conclusão prevista em 2026.
+- Bacharelado em Ciência da Computação pela FEMA.
 - Inglês intermediário e experiência de colaboração com equipe internacional.
 
 ## Ferramentas
@@ -17,8 +17,8 @@ Desenvolvedor de software com experiência em aplicações corporativas, APIs RE
 | --- | --- |
 | **Linguagens** | C#, TypeScript, JavaScript, SQL |
 | **Back-end** | .NET, ASP.NET Core, Entity Framework Core, Node.js, NestJS, APIs REST |
-| **Front-end** | React |
-| **Dados** | PostgreSQL, MySQL, Firebird, Prisma ORM |
+| **Front-end** | React | Next.js | Angular |
+| **Dados** | PostgreSQL, MySQL, Firebird, Oracle, Prisma ORM |
 | **Arquitetura e práticas** | Microsserviços, Event-Driven, Clean Architecture, DDD, CQRS, SOLID, Clean Code |
 | **Cloud e infraestrutura** | AWS (EC2, Lambda, S3, RDS), Docker, Kubernetes, CI/CD |
 | **Observabilidade e identidade** | CloudWatch, Grafana, Datadog, JWT, AWS Cognito, Azure AD |
