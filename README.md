@@ -17,7 +17,7 @@ Desenvolvedor de software com experiência em aplicações corporativas, APIs RE
 | --- | --- |
 | **Linguagens** | C#, TypeScript, JavaScript, SQL |
 | **Back-end** | .NET, ASP.NET Core, Entity Framework Core, Node.js, NestJS, APIs REST |
-| **Front-end** | React | Next.js | Angular |
+| **Front-end** | React, Next.js, Angular |
 | **Dados** | PostgreSQL, MySQL, Firebird, Oracle, Prisma ORM |
 | **Arquitetura e práticas** | Microsserviços, Event-Driven, Clean Architecture, DDD, CQRS, SOLID, Clean Code |
 | **Cloud e infraestrutura** | AWS (EC2, Lambda, S3, RDS), Docker, Kubernetes, CI/CD |
